@@ -9,8 +9,8 @@ An interactive 3-page Power BI dashboard built on a public Kaggle clinical datas
 | `heart.csv` | Original dataset from Kaggle (918 patients, 12 columns) |
 | `heart_cleaning.py` | Python (pandas) script that cleans the data |
 | `heart_clean.csv` | Cleaned data used by the dashboard (917 patients, 22 columns) |
-| `Heart_Disease_Dashboard.pbix` | Power BI report (open with the free Power BI Desktop) |
-| `Heart_Disease_Dashboard.pdf` | PDF export of the dashboard, for viewing without Power BI |
+| `Heart.pbix` | Power BI report (open with the free Power BI Desktop) |
+| `Heart.pdf` | PDF export of the dashboard, for viewing without Power BI |
 
 ## Data cleaning
 
